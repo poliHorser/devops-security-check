@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # 1. Check if the log file path was provided
